@@ -11,7 +11,7 @@ Faz parte da **Formação Vendas com IA** — os outros quatro cursos estão lis
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-consultoria/cursos/252-formacao-vendas-com-ia-2-playbook-de-consultoria-em-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-consultoria/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-consultoria/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-consultoria/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-consultoria/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-consultoria/)
 <!-- /arckhe-backlink:v1 -->
